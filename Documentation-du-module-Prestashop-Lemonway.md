@@ -1,7 +1,9 @@
+# Documentation du module Prestashop Lemonway
+
 La documentation a pour but d'expliquer le fonctionnement du module.  
 Les informations relative à prestashop se basent sur les versions 1.6 et supérieure.
 
-# Création du wallet (compte) temporaire
+## Création du wallet (compte) temporaire
 
 Afin d'encaisser les paiements vous devez créer un wallet tampon depuis l'interface d'administration **Lemonway**.
 
@@ -10,7 +12,7 @@ Une fois sur la page des clients, cliquez sur `action => Création d'un nouveau 
 Remplissez le champs `Id ext.` avec la valeur de votre choix (Ex. wallet-marchand) ainsi que vos données personnelles.  
 Garder en tête `Id ext.` vous en aurez besoin dans la configuration.
 
-# Installation du module
+## Installation du module
 
 Le module n'est pas encore disponible sur la place de marché des addons Prestashop.  
 Vous devez installer l'archive fournie par Lemonway depuis votre interface d'administration Prestashop.
@@ -26,9 +28,9 @@ Une fois installé, vous devez cliquer sur le bouton **Configurer**.
 
 Les options de configurations sont décrites dans la section suivante. 
 
-# Configuration
+## Configuration
 
-## Configuration de l'API
+### Configuration de l'API
 
 Ce sont les informations requises pour que la connection avec la plateforme Lemonway puisse s'établir.
 
@@ -44,7 +46,7 @@ Ce sont les informations requises pour que la connection avec la plateforme Lemo
 |Activer le mode test|Les appels à l'API se font sur les urls de tests|  
 
 
-## Configuration de la méthode
+### Configuration de la méthode
 
 Ce sont les informations modifiant le comportement fonctionnel du module.
 
@@ -53,18 +55,18 @@ Ce sont les informations modifiant le comportement fonctionnel du module.
 |Activer le Oneclic |Affiche le formulaire Oneclic sur la page des méthodes de paiements|
 |Url du css|https://www.lemonway.fr/mercanet_lw.css|  
 
-# Oneclic
+## Oneclic
 
 Le système de oneclic permet à vos client d'enregistrer une empreinte de carte afin de ne pas re-saisir les informations bancaires lors d'un prochain achat.   
 Pour cela, une option leur est mise à disposition avant de valider le paiement.
 
-# Personnalisation de la page de paiement
+## Personnalisation de la page de paiement
 
 Vous pouvez personnaliser la page de paiement en renseignant l'url d'un fichier CSS.  
 Cette url doit être sécurisée par SSL ou TLS.  
 Exemple: https://www.lemonway.fr/mercanet_lw.css
 
-# Effectuer un virement bancaire
+## Effectuer un virement bancaire
 
 Vous pouvez effectuer un virement bancaire depuis l'interface d'administration.  
 Pour cela aller sur le menu `Lemonway => Virements bancaire`
@@ -85,6 +87,6 @@ Ci-dessous la signification des éléments affichés:
 
 Une fois l'IBAN sélectionné et le montant saisi cliquez sur le bouton **Payer**
 
-# Divers
+## Divers
 
 Le wallet SC (principal) est alimenté automatiquement depuis le wallet temporaire.
