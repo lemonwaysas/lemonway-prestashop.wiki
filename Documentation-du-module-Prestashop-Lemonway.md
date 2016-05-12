@@ -1,5 +1,3 @@
-# Documentation du module Prestashop Lemonway
-
 La documentation a pour but d'expliquer le fonctionnement du module.  
 Les informations relative à prestashop se basent sur les versions 1.6 et supérieure.
 
