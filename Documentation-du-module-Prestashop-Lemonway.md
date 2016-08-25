@@ -37,9 +37,9 @@ Ce sont les informations requises pour que la connection avec la plateforme Lemo
 |Identifiant de l'API |Login de l'API fourni par Lemonway |
 |Mot de passe de l'API|Mot de passe fourni par Lemonway|
 |Identifiant du wallet marchand|Correspondant au wallet temporaire crédité. Si ce n'est pas déjà fait vous devez le créer dans le BO Lemonway.|  
-|DIRECTKIT URL|Url de **production** de l'API **DIRECTKIT** fourni par lemonway|
+|DIRECTKIT XML URL|Url de **production** de l'API **DIRECTKIT XML** fourni par lemonway|
 |WEBKIT URL|Url de **production** de l'API **WEBKIT** fourni par lemonway|  
-|DIRECTKIT URL TEST|Url de **TEST** de l'API  **DIRECTKIT** fourni par lemonway|
+|DIRECTKIT XML URL TEST|Url de **TEST** de l'API  **DIRECTKIT XML** fourni par lemonway|
 |WEBKIT URL TEST|Url de **TEST** de l'API **WEBKIT** fourni par lemonway| 
 |Activer le mode test|Les appels à l'API se font sur les urls de tests|  
 
